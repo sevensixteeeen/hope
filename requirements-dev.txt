@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8            # run the tests
+reportlab>=4         # tests create a sample PDF with it
+pyinstaller>=6       # build Hope.exe

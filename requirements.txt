@@ -1,0 +1,5 @@
+anthropic>=2.20      # Claude API (official SDK)
+pypdf>=5.0           # read text from PDFs
+python-docx>=1.1     # read Word .docx files
+comtypes>=1.4 ; sys_platform == "win32"   # read-aloud with the built-in Windows voices
+tkinterdnd2>=0.4     # optional: drag and drop files onto the window
